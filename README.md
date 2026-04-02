@@ -8,6 +8,7 @@ npm start
 Head over to https://vitejs.dev/ to learn more about configuring vite
 ## About Thuledu
 Student at Scrimba following The Fullstack Developer Path and showcasing what I learnt.
+This project showcases my HTML and CSS skills in form of a business card.
 
 ## About Scrimba
 
